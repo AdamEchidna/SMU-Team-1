@@ -23,16 +23,22 @@
         <main class="main-content">
             <header class="header">
                 <h1>Dashboard</h1>
-                <div class="header-menu">
-                    <button class="menu-toggle" onclick="toggleMenu()">
-                        Menu
-                        <div class="menu-icon"><span></span><span></span><span></span></div>
+                <div class="header-actions">
+                    <button class="btn btn-reports" onclick="openReportsModal()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                        View Reports
                     </button>
-                    <div class="dropdown-menu" id="dropdownMenu">
-                        <a href="dashboard.html" class="active">Dashboard</a>
-                        <a href="peer-evaluation.html">Peer Evaluations</a>
-                        <a href="team-members.html">Team Members</a>
-                        <a href="feedback.html">Your Feedback</a>
+                    <div class="header-menu">
+                        <button class="menu-toggle" onclick="toggleMenu()">
+                            Menu
+                            <div class="menu-icon"><span></span><span></span><span></span></div>
+                        </button>
+                        <div class="dropdown-menu" id="dropdownMenu">
+                            <a href="dashboard.html" class="active">Dashboard</a>
+                            <a href="peer-evaluation.html">Peer Evaluations</a>
+                            <a href="team-members.html">Team Members</a>
+                            <a href="feedback.html">Your Feedback</a>
+                        </div>
                     </div>
                 </div>
             </header>
@@ -78,6 +84,30 @@
                 </div>
             </div>
         </main>
+    </div>
+
+    <!-- BI Reports Modal -->
+    <div class="reports-overlay" id="reportsOverlay">
+        <div class="reports-modal">
+            <div class="reports-header">
+                <h2>Business Intelligence Reports</h2>
+                <button class="close-modal" onclick="closeReportsModal()">&times;</button>
+            </div>
+            <div class="reports-body">
+                <div class="report-section">
+                    <h3>Sprint 1 Implementation</h3>
+                    <img src="Sprint1ImplementationMarcusSant.png" alt="Sprint 1 Implementation Report" class="report-chart">
+                </div>
+                <div class="report-section">
+                    <h3>OKR 1.2 Dashboard</h3>
+                    <img src="okr1.2redash-vincent.png.png" alt="OKR 1.2 Report" class="report-chart">
+                </div>
+                <div class="report-section">
+                    <h3>OKR 1.4 Dashboard</h3>
+                    <img src="okr1.4redash-vincent.png" alt="OKR 1.4 Report" class="report-chart">
+                </div>
+            </div>
+        </div>
     </div>
 
     <footer class="site-footer">

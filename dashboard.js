@@ -151,6 +151,22 @@ function evaluateMember(memberName) {
     window.location.href = 'peer-evaluation.html';
 }
 
+function openReportsModal() {
+    document.getElementById('reportsOverlay').classList.add('active');
+}
+
+function closeReportsModal() {
+    document.getElementById('reportsOverlay').classList.remove('active');
+}
+
+// Close modal when clicking outside of it
+document.addEventListener('click', function(e) {
+    const overlay = document.getElementById('reportsOverlay');
+    if (overlay && e.target === overlay) {
+        closeReportsModal();
+    }
+});
+
 function viewEvaluation(memberName) {
     const allEvaluations = JSON.parse(localStorage.getItem('allEvaluations') || '[]');
     const evaluation = allEvaluations.find(evaluation => 
