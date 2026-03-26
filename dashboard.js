@@ -175,6 +175,15 @@ function viewEvaluation(memberName) {
     );
     
     if (evaluation) {
+        // Calculate average rating
+        const average = (
+            parseInt(evaluation.contributes) +
+            parseInt(evaluation.facilitates) +
+            parseInt(evaluation.planning) +
+            parseInt(evaluation.fosters) +
+            parseInt(evaluation.manages)
+        ) / 5;
+        
         // Show evaluation details in a modal or alert
         const details = `
 Evaluation for: ${evaluation.teamMember}
@@ -187,6 +196,8 @@ Ratings:
 • Planning & management: ${evaluation.planning}/5
 • Fosters team environment: ${evaluation.fosters}/5
 • Manages conflict: ${evaluation.manages}/5
+
+Rating Average: ${average.toFixed(2)}/5
 
 Comments: ${evaluation.comments || 'No comments provided'}
         `;
