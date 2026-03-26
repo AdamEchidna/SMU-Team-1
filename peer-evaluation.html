@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peer Evaluation Form - SMU</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="smu-white-logo.png" alt="SMU - Singapore Management University">
+            </div>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item">Dashboard</a>
+                <a href="team-members.html" class="nav-item">Team Members</a>
+                <a href="peer-evaluation.html" class="nav-item current">Peer Evaluations</a>
+                <a href="feedback.html" class="nav-item">Your Feedback</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Peer Evaluation Form</h1>
+                <div class="header-menu">
+                    <button class="menu-toggle" onclick="toggleMenu()">
+                        Menu
+                        <div class="menu-icon"><span></span><span></span><span></span></div>
+                    </button>
+                    <div class="dropdown-menu" id="dropdownMenu">
+                        <a href="dashboard.html">Dashboard</a>
+                        <a href="peer-evaluation.html" class="active">Peer Evaluations</a>
+                        <a href="team-members.html">Team Members</a>
+                        <a href="feedback.html">Your Feedback</a>
+                    </div>
+                </div>
+            </header>
+
+            <form id="peerEvaluationForm" class="evaluation-form">
+                <div class="form-section">
+                <div class="evaluation-header" id="evaluationHeader">
+                    <h3>Peer Evaluation</h3>
+                    <p class="evaluation-context" id="evaluationContext">Loading evaluation details...</p>
+                </div>
+                
+                <!-- Hidden fields populated from dashboard -->
+                <input type="hidden" id="studentId" name="studentId" value="STUDENT_001">
+                <input type="hidden" id="course" name="course" value="">
+                <input type="hidden" id="teamMember" name="teamMember" value="">
+            </div>
+
+                <div class="evaluation-criteria">
+                    <div class="criteria-item">
+                        <label class="criteria-label">Contributes to team:</label>
+                        <div class="rating-group">
+                            <div class="radio-option">
+                                <input type="radio" id="contrib-1" name="contributes" value="1" required>
+                                <label for="contrib-1">Poor</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="contrib-2" name="contributes" value="2">
+                                <label for="contrib-2">2</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="contrib-3" name="contributes" value="3">
+                                <label for="contrib-3">3</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="contrib-4" name="contributes" value="4">
+                                <label for="contrib-4">4</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="contrib-5" name="contributes" value="5">
+                                <label for="contrib-5">Excellent</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="criteria-item">
+                        <label class="criteria-label">Facilitates Contribution:</label>
+                        <div class="rating-group">
+                            <div class="radio-option">
+                                <input type="radio" id="facil-1" name="facilitates" value="1" required>
+                                <label for="facil-1">Poor</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="facil-2" name="facilitates" value="2">
+                                <label for="facil-2">2</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="facil-3" name="facilitates" value="3">
+                                <label for="facil-3">3</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="facil-4" name="facilitates" value="4">
+                                <label for="facil-4">4</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="facil-5" name="facilitates" value="5">
+                                <label for="facil-5">Excellent</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="criteria-item">
+                        <label class="criteria-label">Planning & Management:</label>
+                        <div class="rating-group">
+                            <div class="radio-option">
+                                <input type="radio" id="planning-1" name="planning" value="1" required>
+                                <label for="planning-1">Poor</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="planning-2" name="planning" value="2">
+                                <label for="planning-2">2</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="planning-3" name="planning" value="3">
+                                <label for="planning-3">3</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="planning-4" name="planning" value="4">
+                                <label for="planning-4">4</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="planning-5" name="planning" value="5">
+                                <label for="planning-5">Excellent</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="criteria-item">
+                        <label class="criteria-label">Fosters Team Environment:</label>
+                        <div class="rating-group">
+                            <div class="radio-option">
+                                <input type="radio" id="fosters-1" name="fosters" value="1" required>
+                                <label for="fosters-1">Poor</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="fosters-2" name="fosters" value="2">
+                                <label for="fosters-2">2</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="fosters-3" name="fosters" value="3">
+                                <label for="fosters-3">3</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="fosters-4" name="fosters" value="4">
+                                <label for="fosters-4">4</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="fosters-5" name="fosters" value="5">
+                                <label for="fosters-5">Excellent</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="criteria-item">
+                        <label class="criteria-label">Manages Conflict:</label>
+                        <div class="rating-group">
+                            <div class="radio-option">
+                                <input type="radio" id="manages-1" name="manages" value="1" required>
+                                <label for="manages-1">Poor</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="manages-2" name="manages" value="2">
+                                <label for="manages-2">2</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="manages-3" name="manages" value="3">
+                                <label for="manages-3">3</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="manages-4" name="manages" value="4">
+                                <label for="manages-4">4</label>
+                            </div>
+                            <div class="radio-option">
+                                <input type="radio" id="manages-5" name="manages" value="5">
+                                <label for="manages-5">Excellent</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <div class="form-group">
+                        <label for="comments">Additional Comments:</label>
+                        <textarea id="comments" name="comments" rows="5" placeholder="Provide any additional feedback or comments about this team member's performance..."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="discardForm()">Discard</button>
+                    <button type="submit" class="btn btn-primary">Submit Evaluation</button>
+                </div>
+            </form>
+        </main>
+    </div>
+
+    <!-- Review Modal -->
+    <div class="review-overlay" id="reviewOverlay">
+        <div class="review-modal">
+            <div class="review-header">
+                <h2>Review Your Evaluation</h2>
+                <p>Please confirm your ratings before submitting.</p>
+            </div>
+            <div class="review-body" id="reviewBody">
+                <!-- Populated by JS -->
+            </div>
+            <div class="review-actions">
+                <button type="button" class="btn btn-secondary" id="reviewEditBtn">Edit Responses</button>
+                <button type="button" class="btn btn-primary" id="reviewConfirmBtn">Confirm &amp; Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-section">
+                <h4>Administration Building</h4>
+                <p>Singapore Management University<br>81 Victoria Street<br>Singapore 188065</p>
+            </div>
+            <div class="footer-section">
+                <h4>Get In Touch</h4>
+                <div class="footer-contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    <a href="mailto:enquiry@smu.edu.sg">enquiry@smu.edu.sg</a>
+                </div>
+                <div class="footer-contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>+65 6828 0100</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Singapore Management University. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

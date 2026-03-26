@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluation Submitted - SMU</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="smu-white-logo.png" alt="SMU - Singapore Management University">
+            </div>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item">Dashboard</a>
+                <a href="team-members.html" class="nav-item">Team Members</a>
+                <a href="peer-evaluation.html" class="nav-item active">Peer Evaluations</a>
+                <a href="feedback.html" class="nav-item">Your Feedback</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Peer Evaluation</h1>
+                <div class="header-menu">
+                    <button class="menu-toggle" onclick="toggleMenu()">
+                        Menu
+                        <div class="menu-icon"><span></span><span></span><span></span></div>
+                    </button>
+                    <div class="dropdown-menu" id="dropdownMenu">
+                        <a href="dashboard.html">Dashboard</a>
+                        <a href="peer-evaluation.html" class="active">Peer Evaluations</a>
+                        <a href="team-members.html">Team Members</a>
+                        <a href="feedback.html">Your Feedback</a>
+                    </div>
+                </div>
+            </header>
+
+            <div class="confirmation-container">
+                <div class="confirmation-card">
+                    <div class="success-icon">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="40" cy="40" r="40" fill="#28a745"/>
+                            <path d="M25 40L35 50L55 30" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    
+                    <h2 class="confirmation-title">Evaluation Submitted Successfully!</h2>
+                    
+                    <p class="confirmation-message">
+                        Thank you for completing the peer evaluation. Your feedback has been recorded and will contribute to fair assessment of team contributions.
+                    </p>
+
+                    <div class="submission-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Course:</span>
+                            <span class="detail-value" id="confirmedCourse">SCIT 214 - App</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Team Member Evaluated:</span>
+                            <span class="detail-value" id="confirmedMember">James Lim</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Submission Time:</span>
+                            <span class="detail-value" id="submissionTime">Mar 25, 2026 3:38 PM</span>
+                        </div>
+                    </div>
+
+                    <div class="confirmation-actions">
+                        <button class="btn btn-primary" onclick="window.location.href='peer-evaluation.html'">
+                            Evaluate Another Team Member
+                        </button>
+                        <button class="btn btn-outline" onclick="window.location.href='dashboard.html'">
+                            Return to Dashboard
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-section">
+                <h4>Administration Building</h4>
+                <p>Singapore Management University<br>81 Victoria Street<br>Singapore 188065</p>
+            </div>
+            <div class="footer-section">
+                <h4>Get In Touch</h4>
+                <div class="footer-contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    <a href="mailto:enquiry@smu.edu.sg">enquiry@smu.edu.sg</a>
+                </div>
+                <div class="footer-contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>+65 6828 0100</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Singapore Management University. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

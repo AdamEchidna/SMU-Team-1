@@ -1,0 +1,14 @@
+{
+  "name": "smu-peer-evaluation",
+  "version": "1.0.0",
+  "description": "SMU Peer Evaluation System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "mysql2": "^3.6.5",
+    "body-parser": "^1.20.2"
+  }
+}

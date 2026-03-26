@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Members - SMU Peer Evaluation System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="smu-white-logo.png" alt="SMU - Singapore Management University">
+            </div>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item">Dashboard</a>
+                <a href="team-members.html" class="nav-item current">Team Members</a>
+                <a href="peer-evaluation.html" class="nav-item">Peer Evaluations</a>
+                <a href="feedback.html" class="nav-item">Your Feedback</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <h1>Team Members</h1>
+                <div class="header-menu">
+                    <button class="menu-toggle" onclick="toggleMenu()">
+                        Menu
+                        <div class="menu-icon"><span></span><span></span><span></span></div>
+                    </button>
+                    <div class="dropdown-menu" id="dropdownMenu">
+                        <a href="dashboard.html">Dashboard</a>
+                        <a href="peer-evaluation.html">Peer Evaluations</a>
+                        <a href="team-members.html" class="active">Team Members</a>
+                        <a href="feedback.html">Your Feedback</a>
+                    </div>
+                </div>
+            </header>
+
+            <div class="placeholder-content">
+                <div class="placeholder-card">
+                    <h3>Your Team</h3>
+                    <p>View and manage your team members for each course.</p>
+                    <div class="placeholder-list">
+                        <div class="placeholder-item"></div>
+                        <div class="placeholder-item"></div>
+                        <div class="placeholder-item"></div>
+                        <div class="placeholder-item"></div>
+                    </div>
+                </div>
+
+                <div class="placeholder-card">
+                    <h3>Member Details</h3>
+                    <p>Select a team member to view their profile and evaluation history.</p>
+                    <div class="placeholder-block"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-section">
+                <h4>Administration Building</h4>
+                <p>Singapore Management University<br>81 Victoria Street<br>Singapore 188065</p>
+            </div>
+            <div class="footer-section">
+                <h4>Get In Touch</h4>
+                <div class="footer-contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    <a href="mailto:enquiry@smu.edu.sg">enquiry@smu.edu.sg</a>
+                </div>
+                <div class="footer-contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>+65 6828 0100</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Singapore Management University. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+</html>
